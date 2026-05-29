@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/console/">
+    <Project Path="src/console/RAP/RAP.csproj" />
+  </Folder>
+  <Folder Name="/src/core/">
+    <Project Path="src/core/RAP.Core/RAP.Core.csproj" />
+  </Folder>
+  <Folder Name="/src/rest/">
+    <Project Path="src/rest/RAP.API/RAP.API.csproj" />
+  </Folder>
+</Solution>

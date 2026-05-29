@@ -1,0 +1,6 @@
+@RAP.API_HostAddress = http://localhost:5190
+
+GET {{RAP.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
